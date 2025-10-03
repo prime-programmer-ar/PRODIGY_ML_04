@@ -81,3 +81,13 @@ The matrix visually confirms the model's high accuracy, with most predictions fa
 - Seaborn
 - NumPy
 - tqdm
+
+### Dataset Used
+- https://www.kaggle.com/datasets/gti-upm/leapgestrecog
+
+### Important Note:
+The dataset used in this project is too large and that's why not added in the repository.
+Please download the dataset from the above link in order to run the code perfectly.
+
+
+         
